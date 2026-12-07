@@ -31,8 +31,9 @@
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Part III: position size, cash and several positions](https://snowkonn.github.io/study/stoploss-part3-size.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 32 pages. Position size, cash and several positions.
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Appendix 1: Girsanov's theorem, step by step](https://snowkonn.github.io/study/stoploss-appendix1-girsanov.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 43 pages. Girsanov's theorem proved step by step, for reference.
 
-## Publications (53)
+## Publications (54)
 
+- [버핏의 투자, 퀀트로 국내 재구성 성과 차이를 결정한 주주환원 / Buffett's investing, reconstructed in Korea with quant methods: shareholder returns decided the performance gap](https://stock.naver.com/research/invest/41080): 2026-12-07, Daishin Securities, Factors and styles, Shareholder returns. Full text: https://snowkonn.github.io/reports/2026-12-07-daishin-41080.txt
 - [외국인 매도 점검, 변동성 조건에 따른 재유입 시나리오 / Foreign selling under review: re-entry scenarios by volatility condition](https://stock.naver.com/research/invest/40806): 2026-11-11, Daishin Securities, Investor flows. Full text: https://snowkonn.github.io/reports/2026-11-11-daishin-40806.txt
 - [이익 신뢰가 낮은 기간, 퀄리티 우위 부각 / When earnings are hard to trust, quality stands out](https://stock.naver.com/research/invest/40580): 2026-10-26, Daishin Securities, Factors and styles, Earnings. Full text: https://snowkonn.github.io/reports/2026-10-26-daishin-40580.txt
 - [금리에 할인된 미국, 사이클에 할인된 한국 / The US discounted by rates, Korea discounted by the cycle](https://stock.naver.com/research/invest/40440): 2026-10-13, Daishin Securities, Macro and valuation. Full text: https://snowkonn.github.io/reports/2026-10-13-daishin-40440.txt

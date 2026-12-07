@@ -31,7 +31,12 @@
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Part III: position size, cash and several positions](https://snowkonn.github.io/study/stoploss-part3-size.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 32 pages. Position size, cash and several positions.
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Appendix 1: Girsanov's theorem, step by step](https://snowkonn.github.io/study/stoploss-appendix1-girsanov.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 43 pages. Girsanov's theorem proved step by step, for reference.
 
-## Publications (53)
+## Publications (54)
+
+- [버핏의 투자, 퀀트로 국내 재구성 성과 차이를 결정한 주주환원 / Buffett's investing, reconstructed in Korea with quant methods: shareholder returns decided the performance gap](https://stock.naver.com/research/invest/41080): 2026-12-07, Daishin Securities, Factors and styles, Shareholder returns. Full text: https://snowkonn.github.io/reports/2026-12-07-daishin-41080.txt
+
+  팩터와 저비용 레버리지로 버핏의 알파를 분해한 AQR 연구
+  2026년 12월 1일 작고한 워런 버핏은 많은 투자자가 본보기로 삼아 온 투자자다. 버핏이 이끈 버크셔 해서웨이 주식은 1980년 4월부터 2026년 9월까지 샤프지수(위험 한 단위당 초과수익) 0.72로 미국 주식시장(0.59)의 1.2배를 기록했다. 2017년 4월 이후로는 0.59로 시장(0.78)을 밑돌았다. AQR 연구진은 1976~2017년 버크셔의 성과를 여러 주식에 공통으로 작용하는 특성(팩터)으로 분해했다. 시장 요인만 쓴 알파(팩터로 설명되지 않는 초과수익)는 연 13.4%였으나, 규모·가치·모멘텀에 저베타(BAB)와 우량주(QMJ)를 더한 여섯 팩터로 분해하면 5.4%로 낮아져 통계적으로 0과 구별되지 않았다. 버핏은 저평가되고 시장 민감도가 낮으며 수익성이 높은 대형주를, 보험료로 조달한 연 1.72%의 싼 자금으로 1.7배 레버리지를 써서 보유한 투자자였다. 롱숏 팩터의 국내 초과수익, 대형주
 
 - [외국인 매도 점검, 변동성 조건에 따른 재유입 시나리오 / Foreign selling under review: re-entry scenarios by volatility condition](https://stock.naver.com/research/invest/40806): 2026-11-11, Daishin Securities, Investor flows. Full text: https://snowkonn.github.io/reports/2026-11-11-daishin-40806.txt
 
