@@ -31,7 +31,12 @@
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Part III: position size, cash and several positions](https://snowkonn.github.io/study/stoploss-part3-size.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 32 pages. Position size, cash and several positions.
 - [When Do Stop-Loss and Take-Profit Rules Maximize Long-Run Growth? Appendix 1: Girsanov's theorem, step by step](https://snowkonn.github.io/study/stoploss-appendix1-girsanov.pdf): SoonHo Kwon and Claude Fable 5.2, 2026-11-16, v1.0, 43 pages. Girsanov's theorem proved step by step, for reference.
 
-## Publications (54)
+## Publications (55)
+
+- [연말 배당락, 삼성전자 결산배당이 변수 / Year-end ex-dividend drop: Samsung Electronics' year-end dividend is the variable](https://stock.naver.com/research/invest/41174): 2026-12-16, Daishin Securities, Shareholder returns, Market strategy. Full text: https://snowkonn.github.io/reports/2026-12-16-daishin-41174.txt
+
+  결산배당 절반 이상, 기준일 이듬해로
+  2023년 배당절차 개선 이후 KOSPI 대형주를 중심으로 배당액을 먼저 정하고 기준일을 뒤에 정하는 기업이 많아졌다. 기준일을 이듬해 2~3월로 옮긴 결산배당은 FY2025 KOSPI 결산배당 금액의 절반 이상(68%)으로 늘었다. 정관을 바꾼 기업 대부분이 실제로 기준일을 옮겼고, 기아·금융지주처럼 배당 규모가 큰 기업이 결산배당 기준일을 다음 해 연초로 옮겼다. 그 결과 지난해 연말 배당락에 반영된 결산배당은 결산배당 금액의 3분의 1이었다.
 
 - [버핏의 투자, 퀀트로 국내 재구성 성과 차이를 결정한 주주환원 / Buffett's investing, reconstructed in Korea with quant methods: shareholder returns decided the performance gap](https://stock.naver.com/research/invest/41080): 2026-12-07, Daishin Securities, Factors and styles, Shareholder returns. Full text: https://snowkonn.github.io/reports/2026-12-07-daishin-41080.txt
 

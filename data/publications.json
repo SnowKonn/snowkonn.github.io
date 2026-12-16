@@ -1,5 +1,26 @@
 [
  {
+  "id": "r-invest-41174",
+  "date": "2026-12-16",
+  "house": "대신증권",
+  "category": "invest",
+  "title_ko": "연말 배당락, 삼성전자 결산배당이 변수",
+  "title_en": "Year-end ex-dividend drop: Samsung Electronics' year-end dividend is the variable",
+  "role": "author",
+  "pages": 9,
+  "topics": [
+   "returns",
+   "strategy"
+  ],
+  "summary_ko": "결산배당 절반 이상, 기준일 이듬해로\n\n2023년 배당절차 개선 이후 KOSPI 대형주를 중심으로 배당액을 먼저 정하고 기준일을 뒤에 정하는 기업이 많아졌다. 기준일을 이듬해 2~3월로 옮긴 결산배당은 FY2025 KOSPI 결산배당 금액의 절반 이상(68%)으로 늘었다. 정관을 바꾼 기업 대부분이 실제로 기준일을 옮겼고, 기아·금융지주처럼 배당 규모가 큰 기업이 결산배당 기준일을 다음 해 연초로 옮겼다. 그 결과 지난해 연말 배당락에 반영된 결산배당은 결산배당 금액의 3분의 1이었다.",
+  "naver_url": "https://stock.naver.com/research/invest/41174",
+  "pdf_url": "https://stock.pstatic.net/stock-research/invest/15/20261216_invest_549469000.pdf",
+  "code_url": "",
+  "source": "naver",
+  "file": "reports/2026-12-16-daishin-41174.pdf",
+  "text_file": "reports/2026-12-16-daishin-41174.txt"
+ },
+ {
   "id": "r-invest-41080",
   "date": "2026-12-07",
   "house": "대신증권",
